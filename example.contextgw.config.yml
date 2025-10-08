@@ -1,0 +1,8 @@
+server:
+  - ./target/release/adder-mcp
+privateKey: YOUR_NOSTR_PRIVATE_KEY_HEX_HERE
+relays:
+  - wss://relay.contextvm.org
+public: true
+serverInfoName: "Adder MCP Server"
+encryptionMode: "required"
